@@ -1,0 +1,47 @@
+stop_at_error: True
+
+likelihood:
+  PP_PV:
+
+theory:
+  camb:
+    use_renames: True
+    extra_args:
+      WantTransfer: True
+      AccuracyBoost: 1.0
+      num_massive_neutrinos: 1
+      nnu: 3.046
+      dark_energy_model: ppf
+      kmax: 5.0
+
+params:
+  ombh2: 0.022
+  omch2: 0.12
+  H0: 67
+  tau: 0.07
+  mnu: 0.06
+  nnu: 3.046
+  gamma: 0.55
+  As:
+    value: 2.1e-9
+    latex: A_s
+  ns:
+    value: 0.96
+    latex: n_s
+  sigma8:
+    latex: \sigma_8
+  omegam:
+    latex: \Omega_m
+  omegab:
+    latex: \Omega_b
+  omegal:
+    latex: \Omega_\Lambda
+  M:
+    value: 23.8
+    latex: \mathcal{M}
+  sigv:
+    value: 240
+    latex: \sigma_v
+
+sampler:
+  evaluate: null
